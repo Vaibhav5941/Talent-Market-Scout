@@ -1,0 +1,790 @@
+{
+  "title": "Talent market brief: Software Engineer, Austin",
+  "generated_at": "2026-12-12T10:13:41+00:00",
+  "data_source": "synthetic_fixture",
+  "summary": "The search found 70 unique relevant postings for Software Engineer in Austin. Among them the median disclosed annual salary is USD 113,000, and the leading skills are PostgreSQL, Java, Docker; the outlook is Competitive.",
+  "demand": [
+    {
+      "finding": "70 unique relevant postings were analysed.",
+      "confidence": "High",
+      "evidence_count": 70,
+      "justification": "Count after duplicate and relevance filtering; a sample, not the whole market."
+    },
+    {
+      "finding": "66% of dated postings were published in the last 30 days.",
+      "confidence": "High",
+      "evidence_count": 70,
+      "justification": "46 of 70 postings with a posting date."
+    },
+    {
+      "finding": "Most frequent employers: Synthetic Theta Ltd (9), Synthetic Iota Ltd (8), Synthetic Zeta Ltd (8).",
+      "confidence": "High",
+      "evidence_count": 70,
+      "justification": "Counted over postings that name an employer."
+    },
+    {
+      "finding": "Largest share of postings is in Austin (synthetic area 2) (34%).",
+      "confidence": "High",
+      "evidence_count": 70,
+      "justification": "24 of 70 postings list this location."
+    }
+  ],
+  "compensation": [
+    {
+      "finding": "31.4% of postings state a salary (22 of 70).",
+      "confidence": "High",
+      "evidence_count": 70,
+      "justification": "Adzuna-predicted salaries are not counted as disclosed."
+    },
+    {
+      "finding": "Median annual salary is USD 113,000 (range USD 71,000 to USD 174,000; middle 50%: USD 84,750 to USD 135,250).",
+      "confidence": "Medium",
+      "evidence_count": 22,
+      "justification": "Midpoints of employer-stated ranges; spread is moderate."
+    }
+  ],
+  "skills": [
+    {
+      "finding": "PostgreSQL (technical) appears in 51 of 70 postings (73%).",
+      "confidence": "Medium",
+      "evidence_count": 51,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Java (technical) appears in 36 of 70 postings (51%).",
+      "confidence": "Medium",
+      "evidence_count": 36,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Docker (technical) appears in 30 of 70 postings (43%).",
+      "confidence": "Medium",
+      "evidence_count": 30,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Python (technical) appears in 30 of 70 postings (43%).",
+      "confidence": "Medium",
+      "evidence_count": 30,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "AWS (technical) appears in 28 of 70 postings (40%).",
+      "confidence": "Medium",
+      "evidence_count": 28,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Problem Solving (soft) appears in 20 of 70 postings (29%).",
+      "confidence": "Medium",
+      "evidence_count": 20,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Teamwork (soft) appears in 18 of 70 postings (26%).",
+      "confidence": "Medium",
+      "evidence_count": 18,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Attention to Detail (soft) appears in 16 of 70 postings (23%).",
+      "confidence": "Medium",
+      "evidence_count": 16,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "suggested_salary_band": "USD 84,750 to USD 135,250 per year",
+    "top_skills": [
+      "PostgreSQL",
+      "Java",
+      "Docker",
+      "Python",
+      "AWS"
+    ],
+    "confidence": "Medium",
+    "evidence_count": 22,
+    "justification": "25th-75th percentile of employer-stated annual salaries."
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_explanation": "70 relevant postings from 10 named employers indicate many companies hiring for the same talent.",
+  "run_notes": {
+    "initial_request": "Engineer, Texas",
+    "clarification_questions": [
+      "Which engineering discipline do you mean: software, civil, mechanical, electrical or another?",
+      "Is there a specific city in Texas, or should I search the whole area?"
+    ],
+    "clarification_answers": [
+      "software",
+      "Austin"
+    ],
+    "search_assumptions": [
+      "Country code 'us' inferred for 'Austin'."
+    ],
+    "postings_retrieved": 126,
+    "unique_postings_analysed": 70,
+    "retries": 0,
+    "data_limitations": [
+      "Covers Adzuna listings only, capped by the page limit; not the whole job market.",
+      "Adzuna returns truncated descriptions, so skill frequencies are likely undercounts.",
+      "The hiring outlook uses demand-side signals only; candidate supply is not measured.",
+      "Adzuna reported 42 raw matches for the latest primary query before filtering.",
+      "Removed 53 duplicates and 3 irrelevant postings."
+    ],
+    "search_log": [
+      "No LLM configured: rule-based parsing and templated summary used.",
+      "Planner searched 'Software Engineer' in Austin (us): 42 postings, 1 page(s)",
+      "Planner searched 'software developer' in Austin (us): 42 postings, 1 page(s)",
+      "Planner searched 'software development engineer' in Austin (us): 42 postings, 1 page(s)",
+      "Attempt 1: 70 unique relevant postings (target 15)."
+    ]
+  },
+  "metrics": {
+    "demand": {
+      "total_postings": 70,
+      "dated_postings": 70,
+      "recency": {
+        "0-7 days": 13,
+        "8-30 days": 33,
+        "31+ days": 24,
+        "unknown": 0
+      },
+      "distinct_employers": 10,
+      "postings_with_employer": 70,
+      "top_employers": [
+        [
+          "Synthetic Theta Ltd",
+          9
+        ],
+        [
+          "Synthetic Iota Ltd",
+          8
+        ],
+        [
+          "Synthetic Zeta Ltd",
+          8
+        ],
+        [
+          "Synthetic Alpha Ltd",
+          8
+        ],
+        [
+          "Synthetic Gamma Ltd",
+          8
+        ],
+        [
+          "Synthetic Beta Ltd",
+          7
+        ],
+        [
+          "Synthetic Epsilon Ltd",
+          6
+        ],
+        [
+          "Synthetic Eta Ltd",
+          6
+        ],
+        [
+          "Synthetic Kappa Ltd",
+          5
+        ],
+        [
+          "Synthetic Delta Ltd",
+          5
+        ]
+      ],
+      "top_locations": [
+        [
+          "Austin (synthetic area 2)",
+          24
+        ],
+        [
+          "Austin (synthetic area 3)",
+          24
+        ],
+        [
+          "Austin (synthetic area 1)",
+          22
+        ]
+      ],
+      "top_titles": [
+        [
+          "Software Engineer",
+          24
+        ],
+        [
+          "Software Developer",
+          24
+        ],
+        [
+          "Software Development Engineer",
+          22
+        ]
+      ],
+      "contract_time": {
+        "not stated": 70
+      },
+      "in_requested_location": 70,
+      "remote_mentions": 0
+    },
+    "salary": {
+      "currency": "USD",
+      "total_postings": 70,
+      "disclosed_count": 22,
+      "disclosure_rate": 31.4,
+      "predicted_excluded": 0,
+      "unknown_period_excluded": 0,
+      "periods": {
+        "annual": {
+          "count": 22,
+          "min": 71000.0,
+          "max": 174000.0,
+          "median": 113000.0,
+          "p25": 84750.0,
+          "p75": 135250.0
+        }
+      }
+    },
+    "skills": {
+      "postings_analysed": 70,
+      "batches": 1,
+      "technical": [
+        [
+          "PostgreSQL",
+          51
+        ],
+        [
+          "Java",
+          36
+        ],
+        [
+          "Docker",
+          30
+        ],
+        [
+          "Python",
+          30
+        ],
+        [
+          "AWS",
+          28
+        ],
+        [
+          "Git",
+          26
+        ]
+      ],
+      "soft": [
+        [
+          "Problem Solving",
+          20
+        ],
+        [
+          "Teamwork",
+          18
+        ],
+        [
+          "Attention to Detail",
+          16
+        ],
+        [
+          "Communication",
+          16
+        ]
+      ]
+    }
+  },
+  "references": [
+    {
+      "id": "synthetic-1469206426-0",
+      "title": "Software Engineer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-0"
+    },
+    {
+      "id": "synthetic-1469206426-1",
+      "title": "Software Engineer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-1"
+    },
+    {
+      "id": "synthetic-1469206426-2",
+      "title": "Software Engineer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/1469206426-2"
+    },
+    {
+      "id": "synthetic-1469206426-3",
+      "title": "Software Engineer",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-3"
+    },
+    {
+      "id": "synthetic-1469206426-4",
+      "title": "Software Engineer",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-4"
+    },
+    {
+      "id": "synthetic-1469206426-5",
+      "title": "Software Engineer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/1469206426-5"
+    },
+    {
+      "id": "synthetic-1469206426-6",
+      "title": "Software Engineer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-6"
+    },
+    {
+      "id": "synthetic-1469206426-7",
+      "title": "Software Engineer",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-7"
+    },
+    {
+      "id": "synthetic-1469206426-8",
+      "title": "Software Engineer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/1469206426-8"
+    },
+    {
+      "id": "synthetic-1469206426-9",
+      "title": "Software Engineer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-9"
+    },
+    {
+      "id": "synthetic-1469206426-10",
+      "title": "Software Engineer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-10"
+    },
+    {
+      "id": "synthetic-1469206426-11",
+      "title": "Software Engineer",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/1469206426-11"
+    },
+    {
+      "id": "synthetic-1469206426-12",
+      "title": "Software Engineer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-12"
+    },
+    {
+      "id": "synthetic-1469206426-13",
+      "title": "Software Engineer",
+      "company": "Synthetic Beta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-13"
+    },
+    {
+      "id": "synthetic-1469206426-15",
+      "title": "Software Engineer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-15"
+    },
+    {
+      "id": "synthetic-1469206426-16",
+      "title": "Software Engineer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-16"
+    },
+    {
+      "id": "synthetic-1469206426-18",
+      "title": "Software Engineer",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-18"
+    },
+    {
+      "id": "synthetic-1469206426-19",
+      "title": "Software Engineer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-19"
+    },
+    {
+      "id": "synthetic-1469206426-20",
+      "title": "Software Engineer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/1469206426-20"
+    },
+    {
+      "id": "synthetic-1469206426-26",
+      "title": "Software Engineer",
+      "company": "Synthetic Eta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/1469206426-26"
+    },
+    {
+      "id": "synthetic-1469206426-31",
+      "title": "Software Engineer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-31"
+    },
+    {
+      "id": "synthetic-1469206426-32",
+      "title": "Software Engineer",
+      "company": "Synthetic Beta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/1469206426-32"
+    },
+    {
+      "id": "synthetic-1469206426-34",
+      "title": "Software Engineer",
+      "company": "Synthetic Delta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/1469206426-34"
+    },
+    {
+      "id": "synthetic-1469206426-36",
+      "title": "Software Engineer",
+      "company": "Synthetic Eta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/1469206426-36"
+    },
+    {
+      "id": "synthetic-3310535305-0",
+      "title": "Software Developer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-0"
+    },
+    {
+      "id": "synthetic-3310535305-1",
+      "title": "Software Developer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/3310535305-1"
+    },
+    {
+      "id": "synthetic-3310535305-2",
+      "title": "Software Developer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-2"
+    },
+    {
+      "id": "synthetic-3310535305-3",
+      "title": "Software Developer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-3"
+    },
+    {
+      "id": "synthetic-3310535305-4",
+      "title": "Software Developer",
+      "company": "Synthetic Beta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/3310535305-4"
+    },
+    {
+      "id": "synthetic-3310535305-5",
+      "title": "Software Developer",
+      "company": "Synthetic Beta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-5"
+    },
+    {
+      "id": "synthetic-3310535305-6",
+      "title": "Software Developer",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-6"
+    },
+    {
+      "id": "synthetic-3310535305-7",
+      "title": "Software Developer",
+      "company": "Synthetic Eta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/3310535305-7"
+    },
+    {
+      "id": "synthetic-3310535305-8",
+      "title": "Software Developer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-8"
+    },
+    {
+      "id": "synthetic-3310535305-9",
+      "title": "Software Developer",
+      "company": "Synthetic Beta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-9"
+    },
+    {
+      "id": "synthetic-3310535305-10",
+      "title": "Software Developer",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/3310535305-10"
+    },
+    {
+      "id": "synthetic-3310535305-11",
+      "title": "Software Developer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-11"
+    },
+    {
+      "id": "synthetic-3310535305-13",
+      "title": "Software Developer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/3310535305-13"
+    },
+    {
+      "id": "synthetic-3310535305-17",
+      "title": "Software Developer",
+      "company": "Synthetic Eta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-17"
+    },
+    {
+      "id": "synthetic-3310535305-18",
+      "title": "Software Developer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-18"
+    },
+    {
+      "id": "synthetic-3310535305-20",
+      "title": "Software Developer",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-20"
+    },
+    {
+      "id": "synthetic-3310535305-22",
+      "title": "Software Developer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/3310535305-22"
+    },
+    {
+      "id": "synthetic-3310535305-23",
+      "title": "Software Developer",
+      "company": "Synthetic Delta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-23"
+    },
+    {
+      "id": "synthetic-3310535305-24",
+      "title": "Software Developer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-24"
+    },
+    {
+      "id": "synthetic-3310535305-27",
+      "title": "Software Developer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-27"
+    },
+    {
+      "id": "synthetic-3310535305-29",
+      "title": "Software Developer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-29"
+    },
+    {
+      "id": "synthetic-3310535305-30",
+      "title": "Software Developer",
+      "company": "Synthetic Eta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/3310535305-30"
+    },
+    {
+      "id": "synthetic-3310535305-31",
+      "title": "Software Developer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/3310535305-31"
+    },
+    {
+      "id": "synthetic-3310535305-32",
+      "title": "Software Developer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/3310535305-32"
+    },
+    {
+      "id": "synthetic-2514521189-0",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/2514521189-0"
+    },
+    {
+      "id": "synthetic-2514521189-1",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-1"
+    },
+    {
+      "id": "synthetic-2514521189-2",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-2"
+    },
+    {
+      "id": "synthetic-2514521189-3",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/2514521189-3"
+    },
+    {
+      "id": "synthetic-2514521189-4",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Delta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-4"
+    },
+    {
+      "id": "synthetic-2514521189-6",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/2514521189-6"
+    },
+    {
+      "id": "synthetic-2514521189-7",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-7"
+    },
+    {
+      "id": "synthetic-2514521189-9",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/2514521189-9"
+    },
+    {
+      "id": "synthetic-2514521189-10",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-10"
+    },
+    {
+      "id": "synthetic-2514521189-11",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-11"
+    },
+    {
+      "id": "synthetic-2514521189-12",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Delta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/2514521189-12"
+    },
+    {
+      "id": "synthetic-2514521189-14",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-14"
+    },
+    {
+      "id": "synthetic-2514521189-15",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Theta Ltd",
+      "location": "Austin (synthetic area 1)",
+      "url": "https://example.invalid/job/2514521189-15"
+    },
+    {
+      "id": "synthetic-2514521189-16",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Beta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-16"
+    },
+    {
+      "id": "synthetic-2514521189-17",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Beta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-17"
+    },
+    {
+      "id": "synthetic-2514521189-20",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-20"
+    },
+    {
+      "id": "synthetic-2514521189-22",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Iota Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-22"
+    },
+    {
+      "id": "synthetic-2514521189-23",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Delta Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-23"
+    },
+    {
+      "id": "synthetic-2514521189-26",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-26"
+    },
+    {
+      "id": "synthetic-2514521189-28",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-28"
+    },
+    {
+      "id": "synthetic-2514521189-31",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Eta Ltd",
+      "location": "Austin (synthetic area 2)",
+      "url": "https://example.invalid/job/2514521189-31"
+    },
+    {
+      "id": "synthetic-2514521189-35",
+      "title": "Software Development Engineer",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Austin (synthetic area 3)",
+      "url": "https://example.invalid/job/2514521189-35"
+    }
+  ]
+}

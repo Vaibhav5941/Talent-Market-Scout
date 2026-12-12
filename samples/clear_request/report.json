@@ -1,0 +1,763 @@
+{
+  "title": "Talent market brief: Data Analyst, Bangalore",
+  "generated_at": "2026-12-12T10:13:41+00:00",
+  "data_source": "synthetic_fixture",
+  "summary": "The search found 67 unique relevant postings for Data Analyst in Bangalore. Among them the median disclosed annual salary is INR 965,000, and the leading skills are Excel, Python, Tableau; the outlook is Competitive.",
+  "demand": [
+    {
+      "finding": "67 unique relevant postings were analysed.",
+      "confidence": "High",
+      "evidence_count": 67,
+      "justification": "Count after duplicate and relevance filtering; a sample, not the whole market."
+    },
+    {
+      "finding": "78% of dated postings were published in the last 30 days.",
+      "confidence": "High",
+      "evidence_count": 67,
+      "justification": "52 of 67 postings with a posting date."
+    },
+    {
+      "finding": "Most frequent employers: Synthetic Kappa Ltd (9), Synthetic Iota Ltd (8), Synthetic Delta Ltd (7).",
+      "confidence": "High",
+      "evidence_count": 67,
+      "justification": "Counted over postings that name an employer."
+    },
+    {
+      "finding": "Largest share of postings is in Bangalore (synthetic area 3) (36%).",
+      "confidence": "High",
+      "evidence_count": 67,
+      "justification": "24 of 67 postings list this location."
+    }
+  ],
+  "compensation": [
+    {
+      "finding": "31.3% of postings state a salary (21 of 67).",
+      "confidence": "High",
+      "evidence_count": 67,
+      "justification": "Adzuna-predicted salaries are not counted as disclosed."
+    },
+    {
+      "finding": "Median annual salary is INR 965,000 (range INR 641,000 to INR 1,541,000; middle 50%: INR 832,500 to INR 1,295,000).",
+      "confidence": "Medium",
+      "evidence_count": 21,
+      "justification": "Midpoints of employer-stated ranges; spread is moderate."
+    }
+  ],
+  "skills": [
+    {
+      "finding": "Excel (technical) appears in 37 of 67 postings (55%).",
+      "confidence": "Medium",
+      "evidence_count": 37,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Python (technical) appears in 36 of 67 postings (54%).",
+      "confidence": "Medium",
+      "evidence_count": 36,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Tableau (technical) appears in 34 of 67 postings (51%).",
+      "confidence": "Medium",
+      "evidence_count": 34,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Statistics (technical) appears in 32 of 67 postings (48%).",
+      "confidence": "Medium",
+      "evidence_count": 32,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Power BI (technical) appears in 31 of 67 postings (46%).",
+      "confidence": "Medium",
+      "evidence_count": 31,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Attention to Detail (soft) appears in 25 of 67 postings (37%).",
+      "confidence": "Medium",
+      "evidence_count": 25,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Problem Solving (soft) appears in 17 of 67 postings (25%).",
+      "confidence": "Medium",
+      "evidence_count": 17,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Communication (soft) appears in 14 of 67 postings (21%).",
+      "confidence": "Medium",
+      "evidence_count": 14,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "suggested_salary_band": "INR 832,500 to INR 1,295,000 per year",
+    "top_skills": [
+      "Excel",
+      "Python",
+      "Tableau",
+      "Statistics",
+      "Power BI"
+    ],
+    "confidence": "Medium",
+    "evidence_count": 21,
+    "justification": "25th-75th percentile of employer-stated annual salaries."
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_explanation": "67 relevant postings from 10 named employers indicate many companies hiring for the same talent.",
+  "run_notes": {
+    "initial_request": "Data Analyst, Bangalore",
+    "clarification_questions": [],
+    "clarification_answers": [],
+    "search_assumptions": [
+      "Country code 'in' inferred for 'Bangalore'."
+    ],
+    "postings_retrieved": 126,
+    "unique_postings_analysed": 67,
+    "retries": 0,
+    "data_limitations": [
+      "Covers Adzuna listings only, capped by the page limit; not the whole job market.",
+      "Adzuna returns truncated descriptions, so skill frequencies are likely undercounts.",
+      "The hiring outlook uses demand-side signals only; candidate supply is not measured.",
+      "Adzuna reported 42 raw matches for the latest primary query before filtering.",
+      "Removed 57 duplicates and 2 irrelevant postings."
+    ],
+    "search_log": [
+      "No LLM configured: rule-based parsing and templated summary used.",
+      "Planner searched 'Data Analyst' in Bangalore (in): 42 postings, 1 page(s)",
+      "Planner searched 'business intelligence analyst' in Bangalore (in): 42 postings, 1 page(s)",
+      "Planner searched 'reporting analyst' in Bangalore (in): 42 postings, 1 page(s)",
+      "Attempt 1: 67 unique relevant postings (target 15)."
+    ]
+  },
+  "metrics": {
+    "demand": {
+      "total_postings": 67,
+      "dated_postings": 67,
+      "recency": {
+        "0-7 days": 14,
+        "8-30 days": 38,
+        "31+ days": 15,
+        "unknown": 0
+      },
+      "distinct_employers": 10,
+      "postings_with_employer": 67,
+      "top_employers": [
+        [
+          "Synthetic Kappa Ltd",
+          9
+        ],
+        [
+          "Synthetic Iota Ltd",
+          8
+        ],
+        [
+          "Synthetic Delta Ltd",
+          7
+        ],
+        [
+          "Synthetic Zeta Ltd",
+          7
+        ],
+        [
+          "Synthetic Alpha Ltd",
+          6
+        ],
+        [
+          "Synthetic Gamma Ltd",
+          6
+        ],
+        [
+          "Synthetic Beta Ltd",
+          6
+        ],
+        [
+          "Synthetic Epsilon Ltd",
+          6
+        ],
+        [
+          "Synthetic Theta Ltd",
+          6
+        ],
+        [
+          "Synthetic Eta Ltd",
+          6
+        ]
+      ],
+      "top_locations": [
+        [
+          "Bangalore (synthetic area 3)",
+          24
+        ],
+        [
+          "Bangalore (synthetic area 2)",
+          22
+        ],
+        [
+          "Bangalore (synthetic area 1)",
+          21
+        ]
+      ],
+      "top_titles": [
+        [
+          "Reporting Analyst",
+          23
+        ],
+        [
+          "Data Analyst",
+          22
+        ],
+        [
+          "Business Intelligence Analyst",
+          22
+        ]
+      ],
+      "contract_time": {
+        "not stated": 67
+      },
+      "in_requested_location": 67,
+      "remote_mentions": 0
+    },
+    "salary": {
+      "currency": "INR",
+      "total_postings": 67,
+      "disclosed_count": 21,
+      "disclosure_rate": 31.3,
+      "predicted_excluded": 0,
+      "unknown_period_excluded": 0,
+      "periods": {
+        "annual": {
+          "count": 21,
+          "min": 641000.0,
+          "max": 1541000.0,
+          "median": 965000.0,
+          "p25": 832500.0,
+          "p75": 1295000.0
+        }
+      }
+    },
+    "skills": {
+      "postings_analysed": 67,
+      "batches": 1,
+      "technical": [
+        [
+          "Excel",
+          37
+        ],
+        [
+          "Python",
+          36
+        ],
+        [
+          "Tableau",
+          34
+        ],
+        [
+          "Statistics",
+          32
+        ],
+        [
+          "Power BI",
+          31
+        ],
+        [
+          "SQL",
+          31
+        ]
+      ],
+      "soft": [
+        [
+          "Attention to Detail",
+          25
+        ],
+        [
+          "Problem Solving",
+          17
+        ],
+        [
+          "Communication",
+          14
+        ],
+        [
+          "Teamwork",
+          11
+        ]
+      ]
+    }
+  },
+  "references": [
+    {
+      "id": "synthetic-3600865609-0",
+      "title": "Data Analyst",
+      "company": "Synthetic Delta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/3600865609-0"
+    },
+    {
+      "id": "synthetic-3600865609-1",
+      "title": "Data Analyst",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/3600865609-1"
+    },
+    {
+      "id": "synthetic-3600865609-2",
+      "title": "Data Analyst",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-2"
+    },
+    {
+      "id": "synthetic-3600865609-3",
+      "title": "Data Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/3600865609-3"
+    },
+    {
+      "id": "synthetic-3600865609-4",
+      "title": "Data Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/3600865609-4"
+    },
+    {
+      "id": "synthetic-3600865609-5",
+      "title": "Data Analyst",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-5"
+    },
+    {
+      "id": "synthetic-3600865609-6",
+      "title": "Data Analyst",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/3600865609-6"
+    },
+    {
+      "id": "synthetic-3600865609-7",
+      "title": "Data Analyst",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/3600865609-7"
+    },
+    {
+      "id": "synthetic-3600865609-9",
+      "title": "Data Analyst",
+      "company": "Synthetic Beta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/3600865609-9"
+    },
+    {
+      "id": "synthetic-3600865609-10",
+      "title": "Data Analyst",
+      "company": "Synthetic Delta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/3600865609-10"
+    },
+    {
+      "id": "synthetic-3600865609-11",
+      "title": "Data Analyst",
+      "company": "Synthetic Delta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-11"
+    },
+    {
+      "id": "synthetic-3600865609-14",
+      "title": "Data Analyst",
+      "company": "Synthetic Beta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-14"
+    },
+    {
+      "id": "synthetic-3600865609-16",
+      "title": "Data Analyst",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/3600865609-16"
+    },
+    {
+      "id": "synthetic-3600865609-20",
+      "title": "Data Analyst",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-20"
+    },
+    {
+      "id": "synthetic-3600865609-22",
+      "title": "Data Analyst",
+      "company": "Synthetic Theta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/3600865609-22"
+    },
+    {
+      "id": "synthetic-3600865609-23",
+      "title": "Data Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-23"
+    },
+    {
+      "id": "synthetic-3600865609-26",
+      "title": "Data Analyst",
+      "company": "Synthetic Eta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-26"
+    },
+    {
+      "id": "synthetic-3600865609-27",
+      "title": "Data Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/3600865609-27"
+    },
+    {
+      "id": "synthetic-3600865609-28",
+      "title": "Data Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/3600865609-28"
+    },
+    {
+      "id": "synthetic-3600865609-29",
+      "title": "Data Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-29"
+    },
+    {
+      "id": "synthetic-3600865609-30",
+      "title": "Data Analyst",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/3600865609-30"
+    },
+    {
+      "id": "synthetic-3600865609-32",
+      "title": "Data Analyst",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/3600865609-32"
+    },
+    {
+      "id": "synthetic-1373989548-0",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Delta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-0"
+    },
+    {
+      "id": "synthetic-1373989548-1",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/1373989548-1"
+    },
+    {
+      "id": "synthetic-1373989548-2",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/1373989548-2"
+    },
+    {
+      "id": "synthetic-1373989548-3",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-3"
+    },
+    {
+      "id": "synthetic-1373989548-4",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Eta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/1373989548-4"
+    },
+    {
+      "id": "synthetic-1373989548-5",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Eta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/1373989548-5"
+    },
+    {
+      "id": "synthetic-1373989548-6",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-6"
+    },
+    {
+      "id": "synthetic-1373989548-7",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Beta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/1373989548-7"
+    },
+    {
+      "id": "synthetic-1373989548-9",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Theta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-9"
+    },
+    {
+      "id": "synthetic-1373989548-10",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/1373989548-10"
+    },
+    {
+      "id": "synthetic-1373989548-11",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/1373989548-11"
+    },
+    {
+      "id": "synthetic-1373989548-14",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Delta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/1373989548-14"
+    },
+    {
+      "id": "synthetic-1373989548-18",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-18"
+    },
+    {
+      "id": "synthetic-1373989548-20",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/1373989548-20"
+    },
+    {
+      "id": "synthetic-1373989548-21",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-21"
+    },
+    {
+      "id": "synthetic-1373989548-22",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/1373989548-22"
+    },
+    {
+      "id": "synthetic-1373989548-24",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-24"
+    },
+    {
+      "id": "synthetic-1373989548-28",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/1373989548-28"
+    },
+    {
+      "id": "synthetic-1373989548-32",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/1373989548-32"
+    },
+    {
+      "id": "synthetic-1373989548-33",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Eta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/1373989548-33"
+    },
+    {
+      "id": "synthetic-1373989548-34",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Theta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/1373989548-34"
+    },
+    {
+      "id": "synthetic-1373989548-38",
+      "title": "Business Intelligence Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/1373989548-38"
+    },
+    {
+      "id": "synthetic-4098149520-0",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/4098149520-0"
+    },
+    {
+      "id": "synthetic-4098149520-1",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Delta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-1"
+    },
+    {
+      "id": "synthetic-4098149520-2",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Theta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-2"
+    },
+    {
+      "id": "synthetic-4098149520-3",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/4098149520-3"
+    },
+    {
+      "id": "synthetic-4098149520-4",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Beta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-4"
+    },
+    {
+      "id": "synthetic-4098149520-5",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-5"
+    },
+    {
+      "id": "synthetic-4098149520-6",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/4098149520-6"
+    },
+    {
+      "id": "synthetic-4098149520-7",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-7"
+    },
+    {
+      "id": "synthetic-4098149520-8",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-8"
+    },
+    {
+      "id": "synthetic-4098149520-9",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Beta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/4098149520-9"
+    },
+    {
+      "id": "synthetic-4098149520-10",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Theta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-10"
+    },
+    {
+      "id": "synthetic-4098149520-13",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Epsilon Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-13"
+    },
+    {
+      "id": "synthetic-4098149520-15",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Alpha Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/4098149520-15"
+    },
+    {
+      "id": "synthetic-4098149520-17",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Beta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-17"
+    },
+    {
+      "id": "synthetic-4098149520-19",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Zeta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-19"
+    },
+    {
+      "id": "synthetic-4098149520-20",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Eta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-20"
+    },
+    {
+      "id": "synthetic-4098149520-21",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/4098149520-21"
+    },
+    {
+      "id": "synthetic-4098149520-23",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Delta Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-23"
+    },
+    {
+      "id": "synthetic-4098149520-25",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Gamma Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-25"
+    },
+    {
+      "id": "synthetic-4098149520-26",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Iota Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-26"
+    },
+    {
+      "id": "synthetic-4098149520-29",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Kappa Ltd",
+      "location": "Bangalore (synthetic area 3)",
+      "url": "https://example.invalid/job/4098149520-29"
+    },
+    {
+      "id": "synthetic-4098149520-33",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Theta Ltd",
+      "location": "Bangalore (synthetic area 1)",
+      "url": "https://example.invalid/job/4098149520-33"
+    },
+    {
+      "id": "synthetic-4098149520-34",
+      "title": "Reporting Analyst",
+      "company": "Synthetic Eta Ltd",
+      "location": "Bangalore (synthetic area 2)",
+      "url": "https://example.invalid/job/4098149520-34"
+    }
+  ]
+}
