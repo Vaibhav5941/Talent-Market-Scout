@@ -1,114 +1,114 @@
 {
   "title": "Talent market brief: Software Engineer, Austin",
-  "generated_at": "2026-12-12T10:13:41+00:00",
-  "data_source": "synthetic_fixture",
-  "summary": "The search found 70 unique relevant postings for Software Engineer in Austin. Among them the median disclosed annual salary is USD 113,000, and the leading skills are PostgreSQL, Java, Docker; the outlook is Competitive.",
+  "generated_at": "2026-12-13T07:58:04+00:00",
+  "data_source": "adzuna_live",
+  "summary": "The hiring market for Software Engineer roles in Austin is considered hard to fill with 241 unique postings. The annual median salary stands at 169050 USD, supported by a salary disclosure percentage of 23.7 percent.",
   "demand": [
     {
-      "finding": "70 unique relevant postings were analysed.",
+      "finding": "241 unique relevant postings were analysed.",
       "confidence": "High",
-      "evidence_count": 70,
+      "evidence_count": 241,
       "justification": "Count after duplicate and relevance filtering; a sample, not the whole market."
     },
     {
-      "finding": "66% of dated postings were published in the last 30 days.",
+      "finding": "50% of dated postings were published in the last 30 days.",
       "confidence": "High",
-      "evidence_count": 70,
-      "justification": "46 of 70 postings with a posting date."
+      "evidence_count": 241,
+      "justification": "121 of 241 postings with a posting date."
     },
     {
-      "finding": "Most frequent employers: Synthetic Theta Ltd (9), Synthetic Iota Ltd (8), Synthetic Zeta Ltd (8).",
+      "finding": "Most frequent employers: Oracle (25), Amazon (17), Oracle Corporation (13).",
       "confidence": "High",
-      "evidence_count": 70,
+      "evidence_count": 241,
       "justification": "Counted over postings that name an employer."
     },
     {
-      "finding": "Largest share of postings is in Austin (synthetic area 2) (34%).",
+      "finding": "Largest share of postings is in Austin, Travis County (46%).",
       "confidence": "High",
-      "evidence_count": 70,
-      "justification": "24 of 70 postings list this location."
+      "evidence_count": 241,
+      "justification": "111 of 241 postings list this location."
     }
   ],
   "compensation": [
     {
-      "finding": "31.4% of postings state a salary (22 of 70).",
+      "finding": "23.7% of postings state a salary (57 of 241).",
       "confidence": "High",
-      "evidence_count": 70,
+      "evidence_count": 241,
       "justification": "Adzuna-predicted salaries are not counted as disclosed."
     },
     {
-      "finding": "Median annual salary is USD 113,000 (range USD 71,000 to USD 174,000; middle 50%: USD 84,750 to USD 135,250).",
-      "confidence": "Medium",
-      "evidence_count": 22,
+      "finding": "Median annual salary is USD 169,050 (range USD 70,000 to USD 624,000; middle 50%: USD 140,000 to USD 175,000).",
+      "confidence": "High",
+      "evidence_count": 57,
       "justification": "Midpoints of employer-stated ranges; spread is moderate."
     }
   ],
   "skills": [
     {
-      "finding": "PostgreSQL (technical) appears in 51 of 70 postings (73%).",
+      "finding": "AWS (technical) appears in 14 of 241 postings (6%).",
       "confidence": "Medium",
-      "evidence_count": 51,
+      "evidence_count": 14,
       "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
     },
     {
-      "finding": "Java (technical) appears in 36 of 70 postings (51%).",
+      "finding": "C++ (technical) appears in 11 of 241 postings (5%).",
       "confidence": "Medium",
-      "evidence_count": 36,
+      "evidence_count": 11,
       "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
     },
     {
-      "finding": "Docker (technical) appears in 30 of 70 postings (43%).",
+      "finding": "Linux (technical) appears in 11 of 241 postings (5%).",
       "confidence": "Medium",
-      "evidence_count": 30,
+      "evidence_count": 11,
       "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
     },
     {
-      "finding": "Python (technical) appears in 30 of 70 postings (43%).",
+      "finding": "Java (technical) appears in 8 of 241 postings (3%).",
       "confidence": "Medium",
-      "evidence_count": 30,
+      "evidence_count": 8,
       "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
     },
     {
-      "finding": "AWS (technical) appears in 28 of 70 postings (40%).",
+      "finding": "Python (technical) appears in 8 of 241 postings (3%).",
       "confidence": "Medium",
-      "evidence_count": 28,
+      "evidence_count": 8,
       "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
     },
     {
-      "finding": "Problem Solving (soft) appears in 20 of 70 postings (29%).",
-      "confidence": "Medium",
-      "evidence_count": 20,
-      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
-    },
-    {
-      "finding": "Teamwork (soft) appears in 18 of 70 postings (26%).",
-      "confidence": "Medium",
-      "evidence_count": 18,
-      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
-    },
-    {
-      "finding": "Attention to Detail (soft) appears in 16 of 70 postings (23%).",
+      "finding": "Teamwork (soft) appears in 16 of 241 postings (7%).",
       "confidence": "Medium",
       "evidence_count": 16,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "Communication (soft) appears in 11 of 241 postings (5%).",
+      "confidence": "Medium",
+      "evidence_count": 11,
+      "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
+    },
+    {
+      "finding": "curiosity (soft) appears in 8 of 241 postings (3%).",
+      "confidence": "Medium",
+      "evidence_count": 8,
       "justification": "Matched once per posting; capped at Medium because Adzuna descriptions are truncated."
     }
   ],
   "recommendations": {
     "suggested_job_title": "Software Engineer",
-    "suggested_salary_band": "USD 84,750 to USD 135,250 per year",
+    "suggested_salary_band": "USD 140,000 to USD 175,000 per year",
     "top_skills": [
-      "PostgreSQL",
+      "AWS",
+      "C++",
+      "Linux",
       "Java",
-      "Docker",
-      "Python",
-      "AWS"
+      "Python"
     ],
-    "confidence": "Medium",
-    "evidence_count": 22,
+    "confidence": "High",
+    "evidence_count": 57,
     "justification": "25th-75th percentile of employer-stated annual salaries."
   },
-  "hiring_outlook": "Competitive",
-  "outlook_explanation": "70 relevant postings from 10 named employers indicate many companies hiring for the same talent.",
+  "hiring_outlook": "Hard to fill",
+  "outlook_explanation": "120 of 241 dated postings have been open for over 30 days, suggesting roles stay unfilled.",
   "run_notes": {
     "initial_request": "Engineer, Texas",
     "clarification_questions": [
@@ -122,669 +122,1954 @@
     "search_assumptions": [
       "Country code 'us' inferred for 'Austin'."
     ],
-    "postings_retrieved": 126,
-    "unique_postings_analysed": 70,
+    "postings_retrieved": 300,
+    "unique_postings_analysed": 241,
     "retries": 0,
     "data_limitations": [
       "Covers Adzuna listings only, capped by the page limit; not the whole job market.",
       "Adzuna returns truncated descriptions, so skill frequencies are likely undercounts.",
       "The hiring outlook uses demand-side signals only; candidate supply is not measured.",
-      "Adzuna reported 42 raw matches for the latest primary query before filtering.",
-      "Removed 53 duplicates and 3 irrelevant postings."
+      "184 Adzuna-predicted salaries were excluded from salary statistics.",
+      "Adzuna reported 2,463 raw matches for the latest primary query before filtering.",
+      "Removed 28 duplicates and 31 irrelevant postings."
     ],
     "search_log": [
-      "No LLM configured: rule-based parsing and templated summary used.",
-      "Planner searched 'Software Engineer' in Austin (us): 42 postings, 1 page(s)",
-      "Planner searched 'software developer' in Austin (us): 42 postings, 1 page(s)",
-      "Planner searched 'software development engineer' in Austin (us): 42 postings, 1 page(s)",
-      "Attempt 1: 70 unique relevant postings (target 15)."
+      "Model searched 'Software Engineer' in Austin (us): 150 postings, 3 page(s)",
+      "Model searched 'software developer' in Austin (us): 150 postings, 3 page(s)",
+      "Attempt 1: 241 unique relevant postings (target 15)."
     ]
   },
   "metrics": {
     "demand": {
-      "total_postings": 70,
-      "dated_postings": 70,
+      "total_postings": 241,
+      "dated_postings": 241,
       "recency": {
-        "0-7 days": 13,
-        "8-30 days": 33,
-        "31+ days": 24,
+        "0-7 days": 63,
+        "8-30 days": 58,
+        "31+ days": 120,
         "unknown": 0
       },
-      "distinct_employers": 10,
-      "postings_with_employer": 70,
+      "distinct_employers": 124,
+      "postings_with_employer": 241,
       "top_employers": [
         [
-          "Synthetic Theta Ltd",
-          9
+          "Oracle",
+          25
         ],
         [
-          "Synthetic Iota Ltd",
-          8
+          "Amazon",
+          17
         ],
         [
-          "Synthetic Zeta Ltd",
-          8
+          "Oracle Corporation",
+          13
         ],
         [
-          "Synthetic Alpha Ltd",
-          8
+          "Elastic",
+          12
         ],
         [
-          "Synthetic Gamma Ltd",
-          8
-        ],
-        [
-          "Synthetic Beta Ltd",
+          "Coinbase",
           7
         ],
         [
-          "Synthetic Epsilon Ltd",
-          6
-        ],
-        [
-          "Synthetic Eta Ltd",
-          6
-        ],
-        [
-          "Synthetic Kappa Ltd",
+          "IBM",
           5
         ],
         [
-          "Synthetic Delta Ltd",
-          5
+          "Charles Schwab",
+          4
+        ],
+        [
+          "Levi, Ray & Shoup",
+          3
+        ],
+        [
+          "Procore",
+          3
+        ],
+        [
+          "Judge Group, Inc.",
+          3
         ]
       ],
       "top_locations": [
         [
-          "Austin (synthetic area 2)",
-          24
+          "Austin, Travis County",
+          111
         ],
         [
-          "Austin (synthetic area 3)",
-          24
+          "Bee Cave, Travis County",
+          65
         ],
         [
-          "Austin (synthetic area 1)",
-          22
+          "Tarrytown, Travis County",
+          53
+        ],
+        [
+          "Balcones, Travis County",
+          5
+        ],
+        [
+          "Travis Heights, Travis County",
+          2
+        ],
+        [
+          "West Lake Hills, Travis County",
+          2
+        ],
+        [
+          "Dessau, Travis County",
+          2
+        ],
+        [
+          "Sprinkle, Travis County",
+          1
         ]
       ],
       "top_titles": [
         [
           "Software Engineer",
-          24
+          27
+        ],
+        [
+          "Senior Software Engineer",
+          18
+        ],
+        [
+          "Staff Software Engineer",
+          9
         ],
         [
           "Software Developer",
-          24
+          6
         ],
         [
-          "Software Development Engineer",
-          22
+          "Principal Software Engineer",
+          4
+        ],
+        [
+          "Software Developer 2",
+          4
+        ],
+        [
+          "Senior Software Developer",
+          4
+        ],
+        [
+          "Wireless Software Engineer",
+          3
         ]
       ],
       "contract_time": {
-        "not stated": 70
+        "not stated": 117,
+        "full_time": 124
       },
-      "in_requested_location": 70,
-      "remote_mentions": 0
+      "in_requested_location": 111,
+      "remote_mentions": 23
     },
     "salary": {
       "currency": "USD",
-      "total_postings": 70,
-      "disclosed_count": 22,
-      "disclosure_rate": 31.4,
-      "predicted_excluded": 0,
+      "total_postings": 241,
+      "disclosed_count": 57,
+      "disclosure_rate": 23.7,
+      "predicted_excluded": 184,
       "unknown_period_excluded": 0,
       "periods": {
         "annual": {
-          "count": 22,
-          "min": 71000.0,
-          "max": 174000.0,
-          "median": 113000.0,
-          "p25": 84750.0,
-          "p75": 135250.0
+          "count": 57,
+          "min": 70000.0,
+          "max": 624000.0,
+          "median": 169050.0,
+          "p25": 140000.0,
+          "p75": 175000.0
         }
       }
     },
     "skills": {
-      "postings_analysed": 70,
-      "batches": 1,
+      "postings_analysed": 241,
+      "batches": 3,
       "technical": [
         [
-          "PostgreSQL",
-          51
+          "AWS",
+          14
+        ],
+        [
+          "C++",
+          11
+        ],
+        [
+          "Linux",
+          11
         ],
         [
           "Java",
-          36
-        ],
-        [
-          "Docker",
-          30
+          8
         ],
         [
           "Python",
-          30
+          8
         ],
         [
-          "AWS",
-          28
+          ".NET",
+          7
         ],
         [
-          "Git",
-          26
+          "React",
+          6
+        ],
+        [
+          "REST APIs",
+          5
+        ],
+        [
+          "C#",
+          4
+        ],
+        [
+          "Machine Learning",
+          3
+        ],
+        [
+          "SQL",
+          3
+        ],
+        [
+          ".NET Core",
+          2
+        ],
+        [
+          "CI/CD",
+          2
+        ],
+        [
+          "GCP",
+          2
+        ],
+        [
+          "React JS",
+          2
         ]
       ],
       "soft": [
         [
-          "Problem Solving",
-          20
-        ],
-        [
           "Teamwork",
-          18
-        ],
-        [
-          "Attention to Detail",
           16
         ],
         [
           "Communication",
-          16
+          11
+        ],
+        [
+          "curiosity",
+          8
+        ],
+        [
+          "Problem Solving",
+          6
+        ],
+        [
+          "Analytical Thinking",
+          5
+        ],
+        [
+          "Leadership",
+          3
+        ],
+        [
+          "Stakeholder Management",
+          1
         ]
       ]
     }
   },
   "references": [
     {
-      "id": "synthetic-1469206426-0",
+      "id": "5996272974",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5996272974?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+    },
+    {
+      "id": "5996272946",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "company": "IBM",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5996272946?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+    },
+    {
+      "id": "5975947797",
       "title": "Software Engineer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-0"
+      "company": "Jobot",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5975947797?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB"
     },
     {
-      "id": "synthetic-1469206426-1",
+      "id": "5994772344",
+      "title": "Architect Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5994772344?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16"
+    },
+    {
+      "id": "5996233668",
+      "title": "Staff Software Engineer",
+      "company": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5996233668?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=3DEFFA7812012CFBA687245655CD15B220ED94EE"
+    },
+    {
+      "id": "5994422570",
+      "title": "Principal Software Engineer",
+      "company": "Jobot",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5994422570?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=63B44792F286656440A774E891C2791392ECF23C"
+    },
+    {
+      "id": "5996234281",
+      "title": "Java Software Engineer",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5996234281?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F"
+    },
+    {
+      "id": "5862367266",
+      "title": "Senior Software Engineer - Remote",
+      "company": "Levi, Ray & Shoup",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5862367266?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=1DC77E876B10328CBC2A68B5AE8675205703994E"
+    },
+    {
+      "id": "5994772126",
+      "title": "Senior Staff Software Engineer",
+      "company": "Housecall Pro",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5994772126?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E"
+    },
+    {
+      "id": "5988225894",
+      "title": "Senior Software Engineer, Orchestration",
+      "company": "dbt Labs",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5988225894?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=40AC158D593C42797A60AA3CA9BF05CACFA93097"
+    },
+    {
+      "id": "5863092561",
+      "title": "Software Engineer II - Remote",
+      "company": "Levi, Ray & Shoup",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5863092561?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=B0D8F04D81238831C0D3717F281DB2B640D6C8B4"
+    },
+    {
+      "id": "5989975507",
+      "title": "Wireless Software Engineer",
+      "company": "Congensys Corp.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5989975507?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E"
+    },
+    {
+      "id": "5993735106",
+      "title": "Wireless Software Engineer",
+      "company": "SIGNin Solutions Inc.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993735106?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=C32B515D653F5867B22031DD6F359542E21D593B"
+    },
+    {
+      "id": "5989978241",
+      "title": "Wireless Software Engineer",
+      "company": "Rapsys Technologies",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5989978241?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=C4BF270DDF0C38184876F591398B439EE3CED0D8"
+    },
+    {
+      "id": "5991432036",
+      "title": "Principal Platform Software Engineer",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5991432036?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=591AB016A22C44652C728ECA590E70877C87090B"
+    },
+    {
+      "id": "5973283151",
+      "title": "Senior Platform Software Engineer",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5973283151?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=57C5002DEFA5F7C2E6857BECFF919DC50276F9E4"
+    },
+    {
+      "id": "5993502432",
+      "title": "Principal Software Engineer - Search Infra",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502432?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=143F062D15A00E37DEAE033D9EA211AF161881F6"
+    },
+    {
+      "id": "5983861164",
+      "title": "Senior Principal Software Engineer, Ruby",
+      "company": "Procore",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5983861164?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=0E915A38469B2F13FCC57070AB52C9D2EE30B7DF"
+    },
+    {
+      "id": "5983862005",
+      "title": "Senior Software Engineer, AI Platform",
+      "company": "Procore",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5983862005?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=C275CC30AA5BAD6F0F8A3EC4C749C433DE1E0F87"
+    },
+    {
+      "id": "5993502929",
+      "title": "Principal Software Engineer - Vector Search",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502929?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=CFC48408EA3402BB00CE815EBE30832C75976575"
+    },
+    {
+      "id": "5983861431",
+      "title": "Principal Software Engineer - Infrastructure Platform",
+      "company": "Procore",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5983861431?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=526FDBD496880D831B4C5DF210C01FD9B3377E0A"
+    },
+    {
+      "id": "5993502952",
+      "title": "Senior Software Engineer - Performance Tuning",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502952?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=93D269F7C53DA35572CB8DA0CDD24A277DA78FBB"
+    },
+    {
+      "id": "5993502930",
+      "title": "Principal Software Engineer - Performance Tuning",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502930?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=A1E9C53351C9B56FA4BD63F782B1AAED74743185"
+    },
+    {
+      "id": "5993502129",
+      "title": "Principal Software Engineer - Storage Engine",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502129?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=354CB57DB135CD2BED195115F74160853AF67241"
+    },
+    {
+      "id": "5993502878",
+      "title": "Senior Software Engineer - Vector Search",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502878?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=4E3022AD0CD6F3F8250A8D6EFB7F10D65D6557B9"
+    },
+    {
+      "id": "5988076392",
+      "title": "C++ Software Engineer- Global Market Maker",
+      "company": "Oxford Knight",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5988076392?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=A47EFB34E7079FFAE32AF0BA36331256885018D6"
+    },
+    {
+      "id": "5998555187",
+      "title": "Senior Integration Software Engineer",
+      "company": "Apex Systems",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5998555187?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=744AA0AD3B85667B5DBBE1204EB198EB71ECD8BF"
+    },
+    {
+      "id": "5963697715",
+      "title": "Software Engineer(C,C++)",
+      "company": "CompNova",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5963697715?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=3CEE7D215AF35BAFF565650B88900B280D97993A"
+    },
+    {
+      "id": "5993502239",
+      "title": "Senior Software Engineer II, Cloud Security",
+      "company": "Qualia",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502239?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=DE371EC2646B14B89A621D506D840C062346E524"
+    },
+    {
+      "id": "5989968957",
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5989968957?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=BCC51DB4623F7DD90C0A02749FF6A381B305C918"
+    },
+    {
+      "id": "5991300544",
+      "title": "Senior Software Engineer – Java & API Security",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5991300544?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=01EA821FD4F5CDBABC425E8D96E3AE8419576541"
+    },
+    {
+      "id": "5898538589",
+      "title": "Senior AI Software Engineer with Java",
+      "company": "Purview Services",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5898538589?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=BA8F9DD48D088A96644DB79400E345F19B5FFF7B"
+    },
+    {
+      "id": "5903044904",
+      "title": "Backend Software Engineer (In-person interviews)",
+      "company": "IrisLogic, Inc",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5903044904?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=044D28AF3C4B338340414862A0F5E042A657E8D0"
+    },
+    {
+      "id": "5890075272",
+      "title": "Senior Software Engineer, Online Security & Identi",
+      "company": "Judge Group, Inc.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5890075272?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=D2AD7ED5C48BDBE7351C149AABB989596B13BD71"
+    },
+    {
+      "id": "5843081387",
+      "title": "Principal Software Engineer - AI Infra Compute",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5843081387?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=8BB9E397D46D4B58D2C64BDA36F500E7258E10B7"
+    },
+    {
+      "id": "5951288642",
+      "title": "Senior Software Engineer, Identity & Access Manage",
+      "company": "Judge Group, Inc.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5951288642?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=1144121695927611AF30221F1C51D49E327BF87F"
+    },
+    {
+      "id": "5816120312",
+      "title": "Senior Lead Software Engineer - Open BMC",
+      "company": "Celestica International LP",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5816120312?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=F79531D59831DF96B0E769A2CD9846014D4740AC"
+    },
+    {
+      "id": "5929536486",
+      "title": "Principal Application Software Engineer, Java & Cloud",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5929536486?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=16954350F8DFF40390B625DB5B30CEFA74973B32"
+    },
+    {
+      "id": "5990067081",
+      "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5990067081?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=7018C095B956293E2317F2609264D3D4F4850588"
+    },
+    {
+      "id": "5993502454",
+      "title": "Senior Software Engineer - Query Engine, Database Internals",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502454?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=99D2D7FFF21737EECED8FF5FFB35EEFB606A74C4"
+    },
+    {
+      "id": "5993502328",
+      "title": "Senior Software Engineer - IAM - Control Plane - Platform",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502328?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=4AC12E959452FCBA8D6283890BF36877E89153B7"
+    },
+    {
+      "id": "5993502250",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502250?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=B075FECBF172DF683EFE8580E2ABE7C930079B34"
+    },
+    {
+      "id": "5993502921",
+      "title": "Principal Software Engineer I - Platform Billing Core",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502921?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=9A7F32B82F8081DB3C7555071562106C78A3BD3D"
+    },
+    {
+      "id": "5993502915",
+      "title": "Senior Software Engineer - Storage Engine, Database Internals",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502915?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=1965E74F243C9E5847C4F31B1397E8E4A77B62BD"
+    },
+    {
+      "id": "5963355421",
+      "title": "Senior Staff Software Engineer, Browser (New Products)",
+      "company": "Mozilla",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5963355421?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=3CD0B1012C0D686C1496976E884B3673BA11EAC8"
+    },
+    {
+      "id": "5964988857",
       "title": "Software Engineer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-1"
+      "company": "h2o.ai",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5964988857?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-2",
+      "id": "5989972318",
+      "title": "Full Stack Software Engineer - AI @ Austin, TX",
+      "company": "VBEST Software Inc",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5989972318?se=-vlQ58r28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=0EE534083602471584BA0E3749A6D2D221F8DBAE"
+    },
+    {
+      "id": "5998545109",
+      "title": "Senior Software Engineer - Java, Google Cloud Platform",
+      "company": "Apex Systems",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5998545109?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=9F93169D2C364D520E2ED1E51BEB7B9E462D46C0"
+    },
+    {
+      "id": "5960432083",
+      "title": "Senior Wireless Protocol Stack / 5G Software Engineer",
+      "company": "Austin1 LLC",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5960432083?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=61ED46EB2FA97DA7BA722A107570D82D123FBF03"
+    },
+    {
+      "id": "5993502319",
+      "title": "Principal Software Engineer I - CI/CD - Platform Engineering Productivity",
+      "company": "Elastic",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5993502319?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=DD2824A78F59623A601DCBBF4C72ECB26CFEB662"
+    },
+    {
+      "id": "5980531765",
       "title": "Software Engineer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/1469206426-2"
+      "company": "webAI",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5980531765?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=41BE5AE8429D2FADFF5FFF3B0A20B4A2B2F328F9"
     },
     {
-      "id": "synthetic-1469206426-3",
+      "id": "5999307225",
       "title": "Software Engineer",
-      "company": "Synthetic Epsilon Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-3"
+      "company": "Emerson",
+      "location": "Balcones, Travis County",
+      "url": "https://www.adzuna.com/details/5999307225?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-4",
+      "id": "5966895741",
       "title": "Software Engineer",
-      "company": "Synthetic Epsilon Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-4"
+      "company": "Sustainment",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5966895741?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-5",
+      "id": "5330808978",
       "title": "Software Engineer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/1469206426-5"
+      "company": "Hired Recruiters",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5330808978?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-6",
+      "id": "5916940592",
       "title": "Software Engineer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-6"
+      "company": "Hire Tomorrow",
+      "location": "Travis Heights, Travis County",
+      "url": "https://www.adzuna.com/details/5916940592?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-7",
+      "id": "5923067003",
       "title": "Software Engineer",
-      "company": "Synthetic Kappa Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-7"
+      "company": "GLG",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5923067003?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-8",
+      "id": "5917309507",
       "title": "Software Engineer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/1469206426-8"
+      "company": "Evolent",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5917309507?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-9",
+      "id": "5998097841",
       "title": "Software Engineer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-9"
+      "company": "Emerson",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5998097841?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-10",
+      "id": "5813820550",
       "title": "Software Engineer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-10"
+      "company": "Mia Labs",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5813820550?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-11",
+      "id": "5991316867",
       "title": "Software Engineer",
-      "company": "Synthetic Kappa Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/1469206426-11"
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5991316867?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-12",
+      "id": "5968756436",
       "title": "Software Engineer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-12"
+      "company": "Legible Policy",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5968756436?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-13",
+      "id": "5949042816",
       "title": "Software Engineer",
-      "company": "Synthetic Beta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-13"
+      "company": "Optiver",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5949042816?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-15",
+      "id": "5992379691",
       "title": "Software Engineer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-15"
+      "company": "Wert Group",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5992379691?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-16",
+      "id": "5869143922",
       "title": "Software Engineer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-16"
+      "company": "ManpowerGroup",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5869143922?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-18",
+      "id": "5992379177",
       "title": "Software Engineer",
-      "company": "Synthetic Kappa Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-18"
+      "company": "Craftbridge Digital",
+      "location": "Balcones, Travis County",
+      "url": "https://www.adzuna.com/details/5992379177?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-19",
+      "id": "5944652716",
       "title": "Software Engineer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-19"
+      "company": "Eliassen Group",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5944652716?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-20",
+      "id": "5877952423",
       "title": "Software Engineer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/1469206426-20"
+      "company": "Light",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5877952423?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-26",
+      "id": "5882311825",
       "title": "Software Engineer",
-      "company": "Synthetic Eta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/1469206426-26"
+      "company": "TruDataRx",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5882311825?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-31",
+      "id": "5962559172",
       "title": "Software Engineer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-31"
+      "company": "SolarWinds",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5962559172?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-32",
+      "id": "5967861420",
       "title": "Software Engineer",
-      "company": "Synthetic Beta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/1469206426-32"
+      "company": "Q2 Software",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5967861420?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-34",
+      "id": "5952603046",
       "title": "Software Engineer",
-      "company": "Synthetic Delta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/1469206426-34"
+      "company": "Asure Software",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5952603046?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-1469206426-36",
+      "id": "5922318374",
       "title": "Software Engineer",
-      "company": "Synthetic Eta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/1469206426-36"
+      "company": "Cisco",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5922318374?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-0",
+      "id": "5695270309",
+      "title": "Software Engineer",
+      "company": "Teero",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5695270309?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5954127132",
+      "title": "Software Engineer",
+      "company": "Texas Research International",
+      "location": "West Lake Hills, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5954127132?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=80E9F815E0A8CA9D330F40D1B9DD19B891F88AEA"
+    },
+    {
+      "id": "5888945804",
+      "title": "Software Engineer",
+      "company": "Loombotic",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5888945804?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5897398203",
+      "title": "Oracle Agile PLM Data Migration expert - Software engineer",
+      "company": "Exl Neo Technologies",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5897398203?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=86FB31519800EC6DAF95439117831D0BCB01D71C"
+    },
+    {
+      "id": "5625105442",
+      "title": "Sr. Software Engineer",
+      "company": "CDK Global",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5625105442?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5978737827",
+      "title": "Senior Software Engineer",
+      "company": "Renesas Electronics",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5978737827?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "6001194900",
+      "title": "Principal Software Engineer",
+      "company": "Care.com",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6001194900?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5969760563",
+      "title": "Embedded Software Engineer",
+      "company": "Rise Technical Recruitment",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5969760563?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5936346002",
+      "title": "Principal Software Engineer",
+      "company": "Yotta Energy",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5936346002?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5980479700",
+      "title": "Staff Software Engineer",
+      "company": "Trend Micro",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5980479700?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5995633171",
+      "title": "Sr. Software Engineer",
+      "company": "Care.com",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5995633171?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5953877856",
+      "title": "Senior Software Engineer",
+      "company": "Texas Research International",
+      "location": "West Lake Hills, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5953877856?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=E77BCCCEE2857F7AE2997C832E9946148B049D13"
+    },
+    {
+      "id": "5885749168",
+      "title": "AI Software Engineer",
+      "company": "webAI",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5885749168?se=DKDy58r28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=14435C47A2192ADE9B6E81C34B330747CDA5EA9C"
+    },
+    {
+      "id": "5962938146",
+      "title": "Lead Software Engineer",
+      "company": "Panic Button",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5962938146?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5962854223",
+      "title": "Senior Software Engineer",
+      "company": "Panic Button",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5962854223?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5946537761",
+      "title": "Staff Software Engineer",
+      "company": "Procore Technologies",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5946537761?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5936556819",
+      "title": "Backend Software Engineer",
+      "company": "Self Financial",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5936556819?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5888701591",
+      "title": "Senior Software Engineer",
+      "company": "Doseform",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5888701591?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5986462885",
+      "title": "Software Engineer Manager",
+      "company": "CBRE",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5986462885?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5999513682",
+      "title": "Senior Software Engineer",
+      "company": "Procore Technologies",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5999513682?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5969231065",
+      "title": "Networking Software Engineer",
+      "company": "Insight Global",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5969231065?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5998967840",
+      "title": "Senior Software Engineer",
+      "company": "Ivanti",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5998967840?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5890560317",
+      "title": "Senior Software Engineer",
+      "company": "Thales",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5890560317?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5946041881",
+      "title": "Software Engineer, Hippocampus",
+      "company": "Neuralink",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5946041881?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5778742849",
+      "title": "Lead Software Engineer",
+      "company": "Cox Communications",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5778742849?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5955250066",
+      "title": "Fullstack Software Engineer",
+      "company": "DRH Search",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5955250066?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5962828147",
+      "title": "Senior Software Engineer",
+      "company": "Atom Computing",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5962828147?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5887219436",
+      "title": "Senior Software Engineer",
+      "company": "G2",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5887219436?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "6001439415",
+      "title": "Associate Software Engineer",
+      "company": "Fortive Corporation",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/6001439415?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5945546553",
+      "title": "Software Engineer II",
+      "company": "Fortive",
+      "location": "Balcones, Travis County",
+      "url": "https://www.adzuna.com/details/5945546553?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5989784350",
+      "title": "Software Engineer Analyst",
+      "company": "CBRE",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5989784350?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5982311045",
+      "title": "Junior Software Engineer",
+      "company": "Modern Intelligence",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5982311045?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5938103408",
+      "title": "Senior Software Engineer",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5938103408?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5961533360",
+      "title": "Embedded Software Engineer",
+      "company": "Accelsius",
+      "location": "Balcones, Travis County",
+      "url": "https://www.adzuna.com/details/5961533360?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5955114647",
+      "title": "Senior Software Engineer",
+      "company": "GoodLeap",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5955114647?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5922319121",
+      "title": "Staff Software Engineer",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5922319121?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5330648605",
+      "title": "Principal Software Engineer",
+      "company": "Hired Recruiters",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5330648605?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5866672109",
+      "title": "Senior Software Engineer",
+      "company": "The American Housing Corporation",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5866672109?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5871756080",
+      "title": "Senior Software Engineer",
+      "company": "Acrisure",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5871756080?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5867211629",
+      "title": "Staff Software Engineer",
+      "company": "Datavant",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5867211629?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5992263036",
+      "title": "Senior Software Engineer",
+      "company": "Partner Engineering and Science",
+      "location": "Sprinkle, Travis County",
+      "url": "https://www.adzuna.com/details/5992263036?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5971788515",
+      "title": "Sr Software Engineer",
+      "company": "eBay",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5971788515?se=UKdv6Mr28RGj6o5JssM-ew&utm_medium=api&utm_source=c093b840&v=D7AFA68BCA52F53493773F2AB32069CDD18C741E"
+    },
+    {
+      "id": "5964287802",
+      "title": "Associate Software Engineer",
+      "company": "CDK Global",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5964287802?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5999600918",
+      "title": "Staff Software Engineer",
+      "company": "Esper",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5999600918?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5895223881",
+      "title": "Controls Software Engineer",
+      "company": "Focused",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5895223881?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5198867693",
+      "title": "Software Engineer, Implant",
+      "company": "Neuralink",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5198867693?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5834438519",
+      "title": "Embedded Software Engineer",
+      "company": "Fab2",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5834438519?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5946669114",
+      "title": "Staff Software Engineer",
+      "company": "Sustainment",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5946669114?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5945437176",
+      "title": "Senior Software Engineer",
+      "company": "Episode Six",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5945437176?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5849092368",
+      "title": "Senior Software Engineer",
+      "company": "Datavant",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5849092368?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5933014501",
+      "title": "Lead Software Engineer",
+      "company": "Cadence Systems",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5933014501?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5964378602",
+      "title": "Associate Software Engineer",
+      "company": "Self Financial",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5964378602?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5945883358",
+      "title": "Software Engineer II",
+      "company": "Fortive Corporation",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5945883358?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5000874204",
+      "title": "Senior Software Engineer",
+      "company": "Steadily",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5000874204?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5000865409",
+      "title": "Staff Software Engineer",
+      "company": "Steadily",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5000865409?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5952853395",
+      "title": "Staff Software Engineer",
+      "company": "RealWork Jobs",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5952853395?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5866796622",
+      "title": "Software Engineer II",
+      "company": "Hello Patient",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5866796622?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5798388529",
+      "title": "Senior Software Engineer",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5798388529?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5932047443",
+      "title": "Software Developer (Training Program)",
+      "company": "Year Up United",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5932047443?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=051BDFFDD5AC4936440EB88CD725076D13B7EF48"
+    },
+    {
+      "id": "5843072110",
+      "title": "Principal Software Developer",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5843072110?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=1A7C3429C44FDCEE01BC416563DFC27105F3DD97"
+    },
+    {
+      "id": "6000390895",
+      "title": "Software Developer 3",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6000390895?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=E69EB4DE40DF8ABD1C7D8586F97FF66826FB2321"
+    },
+    {
+      "id": "6000390937",
+      "title": "Software Developer 2",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6000390937?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=256CD8673E4C166673B01BEF272151FEAB50131A"
+    },
+    {
+      "id": "5998727977",
+      "title": "Senior Software Developer",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5998727977?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=D67CC8ED93A8DCA9F58AC234A2D9646715F638A7"
+    },
+    {
+      "id": "5863092657",
+      "title": "Software Developer AI - Remote",
+      "company": "Levi, Ray & Shoup",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5863092657?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=70C1D45157992E32E5D7E569ACBF61937ACB20E4"
+    },
+    {
+      "id": "5953316541",
+      "title": "Backend Software Developer - Remote",
+      "company": "Maximus Inc.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5953316541?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=A049E2B574B8DF702A455A18C8AC7BFC29503556"
+    },
+    {
+      "id": "5953316610",
+      "title": "Frontend Software Developer - Remote",
+      "company": "Maximus Inc.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5953316610?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=15286CF070FAED981E8915B2B759175E80CB3270"
+    },
+    {
+      "id": "5970617214",
+      "title": "Wireless Software Developer",
+      "company": "Cinntra Inc",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5970617214?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=83D42A3AD8D2E51A35A14F478FB4EE23DFF084A0"
+    },
+    {
+      "id": "5843090110",
+      "title": "Principal Software Developer 4",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5843090110?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=17FFE5D96ED4FCA418C85E713FE4E110D1BC2768"
+    },
+    {
+      "id": "5925934284",
+      "title": "Software Development Engineer (React/.NET)",
+      "company": "Charles Schwab",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5925934284?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=5BE9660E67A7B8813D58928A8124570716F96A62"
+    },
+    {
+      "id": "5867410666",
+      "title": "Senior Software Development Engineer in Test (SDET)",
+      "company": "Bill.com",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5867410666?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=9D95CBE2A6D428E2D298E433C84A2CEBB79EFE18"
+    },
+    {
+      "id": "5843072055",
+      "title": "Senior Software Developer - AI Infra Compute",
+      "company": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5843072055?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=605F91B0EF805CBEB3AC3FBB9D16144C8E32DB97"
+    },
+    {
+      "id": "5948638583",
+      "title": "Sr. Software Developer - C#/WPF for UI/UX Development",
+      "company": "Esri",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5948638583?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=1AEEDC41876776E4D9809703218343BF3C35237B"
+    },
+    {
+      "id": "5978996928",
+      "title": "SDET- Software Developer Engineer Test - Mid-Level",
+      "company": "Judge Group, Inc.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5978996928?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=0CACCF685E3C3DAEDCA8AC0F1ED1638FC249CB21"
+    },
+    {
+      "id": "5981041986",
       "title": "Software Developer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-0"
+      "company": "Experis",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5981041986?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-1",
+      "id": "5834403602",
       "title": "Software Developer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/3310535305-1"
+      "company": "Quantiq",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5834403602?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-2",
+      "id": "5953168006",
       "title": "Software Developer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-2"
+      "company": "IBM",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5953168006?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-3",
+      "id": "5974703648",
       "title": "Software Developer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-3"
+      "company": "Goodwill Industries of Central Texas",
+      "location": "Dessau, Travis County",
+      "url": "https://www.adzuna.com/details/5974703648?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-4",
+      "id": "5989598975",
       "title": "Software Developer",
-      "company": "Synthetic Beta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/3310535305-4"
+      "company": "Craftbridge Digital",
+      "location": "Balcones, Travis County",
+      "url": "https://www.adzuna.com/details/5989598975?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-5",
+      "id": "5908175315",
       "title": "Software Developer",
-      "company": "Synthetic Beta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-5"
+      "company": "Universal Background Screening",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5908175315?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-6",
-      "title": "Software Developer",
-      "company": "Synthetic Epsilon Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-6"
+      "id": "5998729150",
+      "title": "Senior VoIP Software Developer / Real-Time Communications Engineer",
+      "company": "Systems Integration Solutions, Inc.",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5998729150?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=EF1D208AB129F7FBEB8E7687B10BE8231D8E660B"
     },
     {
-      "id": "synthetic-3310535305-7",
-      "title": "Software Developer",
-      "company": "Synthetic Eta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/3310535305-7"
+      "id": "5996877486",
+      "title": "Software Developer 2",
+      "company": "My3Tech",
+      "location": "Dessau, Travis County",
+      "url": "https://www.adzuna.com/details/5996877486?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-8",
-      "title": "Software Developer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-8"
+      "id": "5981891270",
+      "title": "Jr Software Developer",
+      "company": "webAI",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5981891270?se=mJNn6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=546043B4E2B6F553EA451A0F80A17B222A65AA9A"
     },
     {
-      "id": "synthetic-3310535305-9",
-      "title": "Software Developer",
-      "company": "Synthetic Beta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-9"
+      "id": "5922337499",
+      "title": "Backend Software Developer",
+      "company": "Maximus",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5922337499?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-10",
-      "title": "Software Developer",
-      "company": "Synthetic Kappa Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/3310535305-10"
+      "id": "5932357867",
+      "title": "Frontend Software Developer",
+      "company": "Maximus",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5932357867?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-11",
-      "title": "Software Developer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-11"
+      "id": "6000949844",
+      "title": "Software Developer 2",
+      "company": "Oracle",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6000949844?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-13",
-      "title": "Software Developer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/3310535305-13"
+      "id": "6001012042",
+      "title": "Software Developer 3",
+      "company": "Oracle",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6001012042?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-17",
-      "title": "Software Developer",
-      "company": "Synthetic Eta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-17"
+      "id": "5796728189",
+      "title": "Principal Software Developer",
+      "company": "Oracle",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5796728189?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-18",
-      "title": "Software Developer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-18"
+      "id": "5999928568",
+      "title": "Software Developer 2",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5999928568?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-20",
-      "title": "Software Developer",
-      "company": "Synthetic Epsilon Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-20"
+      "id": "5798388646",
+      "title": "Principal Software Developer",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5798388646?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-22",
-      "title": "Software Developer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/3310535305-22"
+      "id": "5999928581",
+      "title": "Software Developer 3",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5999928581?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-23",
-      "title": "Software Developer",
-      "company": "Synthetic Delta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-23"
+      "id": "5955892053",
+      "title": "Senior Software Developer",
+      "company": "IBM",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5955892053?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-24",
-      "title": "Software Developer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-24"
+      "id": "5802015018",
+      "title": "Software Developer 4",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5802015018?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-27",
-      "title": "Software Developer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-27"
+      "id": "5997432173",
+      "title": "Senior Software Developer",
+      "company": "Oracle",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5997432173?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-29",
-      "title": "Software Developer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-29"
+      "id": "5998116810",
+      "title": "Senior Software Developer",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5998116810?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-30",
-      "title": "Software Developer",
-      "company": "Synthetic Eta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/3310535305-30"
+      "id": "5977328600",
+      "title": "Software Developer - Mid-Level",
+      "company": "ManpowerGroup",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5977328600?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-31",
-      "title": "Software Developer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/3310535305-31"
+      "id": "5930792716",
+      "title": "Full Stack Software Developer",
+      "company": "Cognizant",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5930792716?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-3310535305-32",
-      "title": "Software Developer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/3310535305-32"
+      "id": "5832949720",
+      "title": "Software Developer- New Graduate",
+      "company": "Quantiq",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5832949720?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-0",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/2514521189-0"
+      "id": "5990582725",
+      "title": "Strategic Software Development Engineer",
+      "company": "York Spaces Systems",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5990582725?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-1",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-1"
+      "id": "5975255766",
+      "title": "Principal Software Development Engineer",
+      "company": "Lumen",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5975255766?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-2",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-2"
+      "id": "5770433078",
+      "title": "Principal Software Developer 4",
+      "company": "Oracle",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5770433078?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-3",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/2514521189-3"
+      "id": "5930694006",
+      "title": "Software Development Engineer I",
+      "company": "CLEAR",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5930694006?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-4",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Delta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-4"
+      "id": "5988282721",
+      "title": "Principal Software Development Engineer",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5988282721?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-6",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/2514521189-6"
+      "id": "5971350147",
+      "title": "Senior .Net Software Developer",
+      "company": "Raag Solutions",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5971350147?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-7",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-7"
+      "id": "5998078449",
+      "title": "Staff Software Development Engineer",
+      "company": "CVS Health",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5998078449?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-9",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/2514521189-9"
+      "id": "5887855424",
+      "title": "Principal Software Developer 4",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5887855424?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-10",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Epsilon Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-10"
+      "id": "5917315492",
+      "title": "Full-Stack Software Developer",
+      "company": "iHeartMedia",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5917315492?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-11",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Alpha Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-11"
+      "id": "5930030747",
+      "title": "Software Development Engineer II",
+      "company": "CLEAR",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5930030747?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-12",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Delta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/2514521189-12"
+      "id": "5936239372",
+      "title": "Full-Stack Software Developer",
+      "company": "iHeartMedia",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5936239372?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-14",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Zeta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-14"
+      "id": "5969669082",
+      "title": "Engineer, Software - Graduate Development Program",
+      "company": "Celestica International LP",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5969669082?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=7A3F61395DE75352D1C1214D5FB6AC3D57CB140A"
     },
     {
-      "id": "synthetic-2514521189-15",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Theta Ltd",
-      "location": "Austin (synthetic area 1)",
-      "url": "https://example.invalid/job/2514521189-15"
+      "id": "6000651408",
+      "title": "Software Development Engineer, Audio Advertising",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6000651408?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=CECCA0110B15ACC4C997B1A44AB068171B5FD9F6"
     },
     {
-      "id": "synthetic-2514521189-16",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Beta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-16"
+      "id": "5918894225",
+      "title": "Software Development Engineer, AWS OpenSearch",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5918894225?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=60D5E9743527EA7068A4C8AA3215CBC8CBF28EF6"
     },
     {
-      "id": "synthetic-2514521189-17",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Beta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-17"
+      "id": "5971557628",
+      "title": "Software Development Engineer, Workshop Studio",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5971557628?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=D1322B8629CB5CBC2B8079CBE6DB116B0E21EC41"
     },
     {
-      "id": "synthetic-2514521189-20",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Kappa Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-20"
+      "id": "6001190820",
+      "title": "Software Development Engineer, Workshop Studio",
+      "company": "Workshop Studio",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6001190820?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=11FE1CA2582CCD1A0BA0B5B869F8FEC3ACF6D129"
     },
     {
-      "id": "synthetic-2514521189-22",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Iota Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-22"
+      "id": "5991065174",
+      "title": "Autonomy Software Engineer – Software Development",
+      "company": "York Spaces Systems",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5991065174?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-23",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Delta Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-23"
+      "id": "5939595071",
+      "title": "Software Development Engineer, Workshop Studio",
+      "company": "AmazonWebServices",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5939595071?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-26",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Epsilon Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-26"
+      "id": "5958327907",
+      "title": "Senior Principal Software Developer - IC5",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5958327907?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-28",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-28"
+      "id": "5833265635",
+      "title": "Software Developer Internship (Summer 2027)",
+      "company": "Quantiq",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5833265635?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-31",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Eta Ltd",
-      "location": "Austin (synthetic area 2)",
-      "url": "https://example.invalid/job/2514521189-31"
+      "id": "5981040699",
+      "title": "Senior Principal Software Developer - IC5",
+      "company": "Oracle Corporation",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5981040699?utm_medium=api&utm_source=c093b840"
     },
     {
-      "id": "synthetic-2514521189-35",
-      "title": "Software Development Engineer",
-      "company": "Synthetic Gamma Ltd",
-      "location": "Austin (synthetic area 3)",
-      "url": "https://example.invalid/job/2514521189-35"
+      "id": "5971432942",
+      "title": "Software Development Engineer, ROBOTICS - 2027",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5971432942?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=A91104E9D584B0C75292DF4083CE030E5D110174"
+    },
+    {
+      "id": "6001209512",
+      "title": "Senior Audio Software Development Engineer",
+      "company": "HP",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/6001209512?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5775525692",
+      "title": "Software Developer 5 , AI Infrastructure",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5775525692?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5999028462",
+      "title": "Remote Software Developer ($200/hr)",
+      "company": "Turing",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5999028462?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5860445060",
+      "title": "Software Development Engineer (React/.NET)",
+      "company": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5860445060?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5973565856",
+      "title": "Software Development Engineer - Silicon Development Infrastructure",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5973565856?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=E81871C1935CC00C387E1E0C6D2BA85B0C2523B5"
+    },
+    {
+      "id": "5992220861",
+      "title": "Software Development Engineer II, System Health",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5992220861?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=E40624D8F9D4C768A4C59FCEA94067A7F953E63B"
+    },
+    {
+      "id": "5920651652",
+      "title": "Software Development Engineer, AWS OpenSearch Service",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5920651652?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=AB572497731CDE84B4093E4420B93F9F01DF9734"
+    },
+    {
+      "id": "6000935031",
+      "title": "Sr. Software Development Engineer, Agentic AI",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6000935031?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2"
+    },
+    {
+      "id": "5919146644",
+      "title": "AWS Marketplace - Software Development Engineer, Marketplace",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5919146644?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=E4F8B3CAFD47645865F2ED4F4B508F0E1621D8EB"
+    },
+    {
+      "id": "5992068209",
+      "title": "Software Development Engineer, Flex Offer Journey",
+      "company": "Amazon Flex",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5992068209?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=479A7B697B39AAD1CE47C4644B2AFC7CE3F3C076"
+    },
+    {
+      "id": "5869049698",
+      "title": "Software Development Engineer, AWS Vulnerability Management",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5869049698?se=btTh6cr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=0FE32F116BB5666766731BB51B766BE820C8B6E4"
+    },
+    {
+      "id": "5964771397",
+      "title": "Entry Level Software Developer-Different locations",
+      "company": "IBM",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5964771397?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5886451076",
+      "title": "Software Development Engineer, AWS OpenSearch Service",
+      "company": "AmazonWebServices",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5886451076?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5994797181",
+      "title": "Senior Software Developer - Healthcare Education Platform",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5994797181?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5988264055",
+      "title": "Full Stack Software Developer - Java & .NET",
+      "company": "Cognizant",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5988264055?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5999248328",
+      "title": "Software Development Engineer- Product Reliability Engineering",
+      "company": "Visa",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5999248328?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5989718421",
+      "title": "Full‑Stack Software Developer (FC-50024371)",
+      "company": "Cirrus Logic",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5989718421?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5726585388",
+      "title": "Lead Embedded Software Development Engineer - 2045516",
+      "company": "VetRamp",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5726585388?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5829850351",
+      "title": "Senior Software Developer - AI Infra Compute",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5829850351?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5828699391",
+      "title": "Senior Software Developer - AI Infra Compute",
+      "company": "Oracle",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5828699391?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5995877229",
+      "title": "Software Development Engineer, AWS Vulnerability Management (AVM)",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5995877229?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=171D40A7477722087F79A8178259239B27FD5B75"
+    },
+    {
+      "id": "5878252743",
+      "title": "Software Development Engineer III, Amazon Privacy Services",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5878252743?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=8F6D3746446073C6E5E6AC8A8C2CCE610A21BB39"
+    },
+    {
+      "id": "5979860584",
+      "title": "SDET- Software Developer Engineer Test - Mid-Level",
+      "company": "ManpowerGroup",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5979860584?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5977334831",
+      "title": "Senior Software Developer | Oracle Database Platform Engineering",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5977334831?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5979980897",
+      "title": "Software Development Engineer - Security, Enterprise Technology Services",
+      "company": "Apple",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5979980897?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5717404206",
+      "title": "Principal Engineer Software - Developer Experience, Backend (Chronosphere)",
+      "company": "Palo Alto Networks",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5717404206?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5961530599",
+      "title": "Software Development Engineer II, Data Engineering, Annapurna Labs",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5961530599?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5930810294",
+      "title": "Senior Software Developer - Oracle Health, AI Platform Engineering",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5930810294?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5989806280",
+      "title": "Senior Principal Software Developer/Architect - Digital Ambulance (IC5)",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5989806280?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "6001303317",
+      "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/6001303317?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=86FABFF629AA804533A5C7959BCBEE1ED87EC64F"
+    },
+    {
+      "id": "5995879378",
+      "title": "Embedded Software Development Engineer II, AWS Hardware Engineering Services",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5995879378?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=03CBF72F59B46D3E477FF1A9C6A9F92080BB5E40"
+    },
+    {
+      "id": "5937436971",
+      "title": "Software Development Engineer II, Amazon Vulnerability Management Service (AVMS)",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5937436971?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=A8B984EE3CC2FD80114E7A81BDD1EE99506B9DCD"
+    },
+    {
+      "id": "5878104929",
+      "title": "Software Development Engineer II, Defensive Security - Security Findings Management",
+      "company": "Amazon",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5878104929?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=7E64DABEF8399628FE934CACFD8A64BEEB31E893"
+    },
+    {
+      "id": "5804693061",
+      "title": "M-7/16 - 12765 - Adabas / Natural Software Developer - Remote",
+      "company": "FHR",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5804693061?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5923423310",
+      "title": "Principal Software Development Engineer (IC4) - Network Region Build (NRB)",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5923423310?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5981043688",
+      "title": "Staff Software Engineer – Developer Experience",
+      "company": "General Motors",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5981043688?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5330718702",
+      "title": "Senior Software Engineer - Developer Experience",
+      "company": "Hired Recruiters",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5330718702?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5940145614",
+      "title": "Manager, Software Engineering - Developer Support",
+      "company": "Q2 Software",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5940145614?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5970527524",
+      "title": "Engineer, Software - Graduate Development Program",
+      "company": "Celestica",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5970527524?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5938103380",
+      "title": "Staff Software Engineer, Developer Infrastructure",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5938103380?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5922319186",
+      "title": "Senior Software Engineer, Developer Infrastructure",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5922319186?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5949464585",
+      "title": "Principal Software Development Engineer, Object Storage | Onsite in Nashville, TN | Relocation Assistance Available",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5949464585?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5998054493",
+      "title": "Software Salesforce Developer 3 - Austin, TX (HYBRID) NEED ONLY AUSTIN CANDIDATES (12 YEARS)",
+      "company": "Avtech Solutions",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5998054493?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=521089685B096599EB4FF93F296759501FC795BB"
+    },
+    {
+      "id": "5922319120",
+      "title": "Staff Software Engineer, Developer Infrastructure (Test Infrastructure)",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5922319120?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5961874805",
+      "title": "Staff Software Engineer, AI Developer Productivity",
+      "company": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5961874805?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5965659009",
+      "title": "NPI Software / Hardware Test Development Engineer Manager",
+      "company": "Jabil",
+      "location": "Austin, Travis County",
+      "url": "https://www.adzuna.com/details/5965659009?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5994797191",
+      "title": "Senior Platform Software Engineer (OCI - Developer Platform)",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5994797191?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5924340278",
+      "title": "Principal Platform Software Engineer (OCI - Developer Platform)",
+      "company": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "url": "https://www.adzuna.com/details/5924340278?utm_medium=api&utm_source=c093b840"
+    },
+    {
+      "id": "5989969975",
+      "title": "Senior Wireless Protocol Stack / 5G Software Engineer (Austin TX, Cupertino CA, San Diego CA, Los Angeles CA, Redmond WA)",
+      "company": "Connect Tech+Talent",
+      "location": "Bee Cave, Travis County",
+      "url": "https://www.adzuna.com/land/ad/5989969975?se=kidv6sr28RGtX7yeciEipw&utm_medium=api&utm_source=c093b840&v=D6EFA196DA497F2114648CA704664D3813D7EBA6"
+    },
+    {
+      "id": "5981197101",
+      "title": "Senior Software Engineer – Oracle Application Developer",
+      "company": "Fathom Management LLC",
+      "location": "Travis Heights, Travis County",
+      "url": "https://www.adzuna.com/details/5981197101?utm_medium=api&utm_source=c093b840"
     }
   ]
 }

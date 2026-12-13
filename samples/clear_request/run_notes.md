@@ -1,6 +1,6 @@
 # Sample run: clear request
 
-**SYNTHETIC TEST DATA. These postings are invented fixtures used to demonstrate the software. This is NOT market research.**
+**Generated from the live Adzuna API.**
 
 Input: `Data Analyst, Bangalore` · thread_id: `sample-clear_request`
 
@@ -31,11 +31,10 @@ None needed.
 
 ## Search log
 
-- No LLM configured: rule-based parsing and templated summary used.
-- Planner searched 'Data Analyst' in Bangalore (in): 42 postings, 1 page(s)
-- Planner searched 'business intelligence analyst' in Bangalore (in): 42 postings, 1 page(s)
-- Planner searched 'reporting analyst' in Bangalore (in): 42 postings, 1 page(s)
-- Attempt 1: 67 unique relevant postings (target 15).
+- Model searched 'Data Analyst' in Bangalore (in): 150 postings, 3 page(s)
+- Model searched 'business intelligence analyst' in Bangalore (in): 30 postings, 1 page(s)
+- Model searched 'reporting analyst' in Bangalore (in): 150 postings, 3 page(s)
+- Attempt 1: 186 unique relevant postings (target 15).
 
 ## Outputs
 

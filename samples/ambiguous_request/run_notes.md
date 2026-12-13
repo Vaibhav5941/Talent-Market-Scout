@@ -1,6 +1,6 @@
 # Sample run: ambiguous request
 
-**SYNTHETIC TEST DATA. These postings are invented fixtures used to demonstrate the software. This is NOT market research.**
+**Generated from the live Adzuna API.**
 
 Input: `Engineer, Texas` · thread_id: `sample-ambiguous_request`
 
@@ -35,11 +35,9 @@ Input: `Engineer, Texas` · thread_id: `sample-ambiguous_request`
 
 ## Search log
 
-- No LLM configured: rule-based parsing and templated summary used.
-- Planner searched 'Software Engineer' in Austin (us): 42 postings, 1 page(s)
-- Planner searched 'software developer' in Austin (us): 42 postings, 1 page(s)
-- Planner searched 'software development engineer' in Austin (us): 42 postings, 1 page(s)
-- Attempt 1: 70 unique relevant postings (target 15).
+- Model searched 'Software Engineer' in Austin (us): 150 postings, 3 page(s)
+- Model searched 'software developer' in Austin (us): 150 postings, 3 page(s)
+- Attempt 1: 241 unique relevant postings (target 15).
 
 ## Outputs
 
