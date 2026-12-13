@@ -27,10 +27,10 @@ or stops if role, location or country is still unknown.
 
 | Failure | Handling |
 |---|---|
-| Bad keys | Clear message, run ends |
+| Bad Adzuna keys | Clear message, run ends |
 | Timeout, 5xx, 429 | Up to 3 attempts with backoff; partial pages kept and disclosed |
 | LLM down or bad output | Planned searches, rule parsing, templated summary |
-| Too few postings | Two broadening retries, then Low confidence and a disclosed limitation |
+| Too few postings | Two broadening retries, then lower confidence and a disclosed limitation |
 | Invalid report | One regeneration, then stop |
 
 ## Limitations
@@ -38,8 +38,12 @@ or stops if role, location or country is still unknown.
 Single source with truncated descriptions; capped sample; the outlook is an unvalidated heuristic
 without supply data; dictionaries favour tech roles; checkpoints do not survive restarts.
 
-## With more time
+## What's next
 
 SQLite or Postgres checkpointer; several data sources; embedding-based relevance; trend history to
 calibrate the outlook; full-batch LLM skill extraction with an evaluation set; response caching to
 save API quota; documented exchange rates if cross-currency comparison is needed.
+
+## AI usage
+
+I used an AI assistant to write the code.
